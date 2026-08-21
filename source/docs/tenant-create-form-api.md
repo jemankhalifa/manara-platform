@@ -623,7 +623,7 @@ Timeout: 240 ثانية
 
 ```json
 {
-  "openaiKey": "sk-..."
+  "openaiKey": ""
 }
 ```
 
