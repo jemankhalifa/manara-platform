@@ -567,11 +567,11 @@ Timeout: 240 ثانية (طلب طويل)
 
 ```json
 {
-  "openaiKey": "sk-..."
+  "openaiKey": ""
 }
 ```
 
-> `openaiKey` اختياري إذا كان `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` مضبوطًا على السيرفر.  
+> `openaiKey` اختياري إذا كان مضبوطًا على السيرفر.  
 > يتطلب `description` في بيانات المنصة.
 
 **Response ناجح — `200`:**
