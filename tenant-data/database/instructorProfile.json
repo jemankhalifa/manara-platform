@@ -1,0 +1,42 @@
+[
+  {
+    "id": "8f749643-7371-4e5c-8f45-88a57fec4e84",
+    "userId": "36d2b6b9-ff94-4b41-8b79-eae9784c218e",
+    "specialty": null,
+    "experience": null,
+    "website": null,
+    "twitter": null,
+    "payoutMethod": null,
+    "payoutEmail": null,
+    "bankDetails": null,
+    "revenueShare": 70,
+    "commissionConfig": null,
+    "verified": false,
+    "totalStudents": 0,
+    "totalCourses": 0,
+    "totalRevenue": 0,
+    "averageRating": 0,
+    "createdAt": "2026-05-11T14:50:43.230Z",
+    "updatedAt": "2026-05-11T14:50:43.230Z"
+  },
+  {
+    "id": "1f19044e-2ade-4da5-b88c-999088a07086",
+    "userId": "d9be6deb-8ac0-4eb9-b771-a9abc92f11d6",
+    "specialty": null,
+    "experience": null,
+    "website": null,
+    "twitter": null,
+    "payoutMethod": null,
+    "payoutEmail": null,
+    "bankDetails": null,
+    "revenueShare": 70,
+    "commissionConfig": null,
+    "verified": false,
+    "totalStudents": 0,
+    "totalCourses": 0,
+    "totalRevenue": 0,
+    "averageRating": 0,
+    "createdAt": "2026-05-11T14:50:06.251Z",
+    "updatedAt": "2026-05-14T19:55:07.765Z"
+  }
+]

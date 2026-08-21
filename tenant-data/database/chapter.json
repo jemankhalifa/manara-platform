@@ -1,0 +1,41 @@
+[
+  {
+    "id": "75a7bbd9-780c-4cec-a8a5-9f221272ab93",
+    "title": "المتغيرات وأنواع البيانات",
+    "titleAr": null,
+    "description": null,
+    "order": 2,
+    "courseId": "d9515abd-e66b-487b-acbf-32d70d5637cf",
+    "price": null,
+    "isFree": false,
+    "isPublished": true,
+    "createdAt": "2026-05-11T06:25:45.109Z",
+    "updatedAt": "2026-05-11T06:25:45.109Z"
+  },
+  {
+    "id": "7fa4d89a-fb47-4d6e-abfa-bfa87527c25f",
+    "title": "التحكم في التدفق",
+    "titleAr": null,
+    "description": null,
+    "order": 3,
+    "courseId": "d9515abd-e66b-487b-acbf-32d70d5637cf",
+    "price": null,
+    "isFree": false,
+    "isPublished": true,
+    "createdAt": "2026-05-11T06:25:45.119Z",
+    "updatedAt": "2026-05-11T06:25:45.119Z"
+  },
+  {
+    "id": "e929f0f3-7145-402c-a6ae-f99d0e16dad1",
+    "title": "مقدمة إلى بايثون",
+    "titleAr": null,
+    "description": null,
+    "order": 1,
+    "courseId": "d9515abd-e66b-487b-acbf-32d70d5637cf",
+    "price": null,
+    "isFree": false,
+    "isPublished": true,
+    "createdAt": "2026-05-11T06:25:45.090Z",
+    "updatedAt": "2026-05-11T06:25:45.090Z"
+  }
+]

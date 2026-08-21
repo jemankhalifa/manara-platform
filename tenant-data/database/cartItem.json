@@ -1,0 +1,24 @@
+[
+  {
+    "id": "9ad5af25-443f-470d-aeee-b6098ea7f470",
+    "userId": "cde212c9-9879-468e-8295-27d553e86240",
+    "courseId": "f400acfa-c183-474c-b08b-2f67e3e8fe67",
+    "chapterId": null,
+    "lessonId": null,
+    "productId": null,
+    "categoryId": null,
+    "quantity": 2,
+    "createdAt": "2026-05-19T14:23:17.570Z"
+  },
+  {
+    "id": "dd6aee5d-1d43-4a92-a920-4849bbcef75b",
+    "userId": "804a9bbd-0869-40b2-8e2f-109580248c4f",
+    "courseId": "f400acfa-c183-474c-b08b-2f67e3e8fe67",
+    "chapterId": null,
+    "lessonId": null,
+    "productId": null,
+    "categoryId": null,
+    "quantity": 2,
+    "createdAt": "2026-05-11T14:52:14.337Z"
+  }
+]

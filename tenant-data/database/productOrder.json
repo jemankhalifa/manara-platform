@@ -1,0 +1,13 @@
+[
+  {
+    "id": "1f69107c-61af-459e-a1fa-246b627311b2",
+    "productId": "797f7dd6-0730-457b-b9a2-e87b91680753",
+    "userId": "cde212c9-9879-468e-8295-27d553e86240",
+    "quantity": 1,
+    "total": 1,
+    "status": "completed",
+    "address": null,
+    "createdAt": "2026-05-20T19:07:54.386Z",
+    "updatedAt": "2026-05-20T19:07:54.386Z"
+  }
+]

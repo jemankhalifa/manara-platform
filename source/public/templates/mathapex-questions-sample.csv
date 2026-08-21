@@ -1,0 +1,4 @@
+question,questionAr,type,category,difficulty,correctAnswer,options,points
+"What is 2 + 2?","كم ناتج ٢ + ٢؟",multiple_choice,EST2,easy,b,"[{""id"":""a"",""text"":""3"",""textAr"":""٣"",""isCorrect"":false},{""id"":""b"",""text"":""4"",""textAr"":""٤"",""isCorrect"":true},{""id"":""c"",""text"":""5"",""textAr"":""٥"",""isCorrect"":false}]",5
+"The sky is blue.","السماء زرقاء.",true_false,EST2,medium,true,"[{""id"":""true"",""text"":""True"",""textAr"":""صح"",""isCorrect"":true},{""id"":""false"",""text"":""False"",""textAr"":""خطأ"",""isCorrect"":false}]",3
+"Capital of Egypt?","عاصمة مصر؟",short_answer,EST2,medium,ans,"[{""id"":""ans"",""text"":""Cairo"",""textAr"":""القاهرة"",""isCorrect"":true}]",5

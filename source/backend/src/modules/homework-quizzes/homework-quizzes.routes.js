@@ -1,0 +1,14 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const auth_1 = require("../../middleware/auth");
+const homework_quizzes_controller_1 = require("./homework-quizzes.controller");
+const router = (0, express_1.Router)();
+const educatorAuth = [auth_1.authenticate, (0, auth_1.authorize)('ADMIN', 'INSTRUCTOR', 'TEACHER')];
+router.get('/', ...educatorAuth, homework_quizzes_controller_1.homeworkQuizzesController.listEducator);
+router.get('/:lessonId', ...educatorAuth, homework_quizzes_controller_1.homeworkQuizzesController.getDetail);
+router.put('/:lessonId', ...educatorAuth, homework_quizzes_controller_1.homeworkQuizzesController.update);
+router.post('/:lessonId/clone', ...educatorAuth, homework_quizzes_controller_1.homeworkQuizzesController.clone);
+router.get('/:lessonId/assignees', ...educatorAuth, homework_quizzes_controller_1.homeworkQuizzesController.getAssignees);
+router.put('/:lessonId/assignees', ...educatorAuth, homework_quizzes_controller_1.homeworkQuizzesController.setAssignees);
+exports.default = router;

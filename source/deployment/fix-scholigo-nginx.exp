@@ -1,0 +1,17 @@
+#!/usr/bin/expect -f
+set timeout 20
+set password "2%1W3R/Vf5i%"
+spawn ssh -o StrictHostKeyChecking=no root@77.237.232.181 {bash -c '
+set -e
+CONF="/etc/nginx/conf.d/00-scholigo.anmka.com.ssl.conf"
+# Update ports: 5003->5002, 4000->3002
+# Update uploads path: scholigo.anmka.com/backend -> scholigo.anmka.com/public_html/backend
+sed -i.bak "s/127.0.0.1:5003/127.0.0.1:5002/g" "$CONF"
+sed -i "s/127.0.0.1:4000/127.0.0.1:3002/g" "$CONF"
+sed -i "s|scholigo.anmka.com/backend/uploads|scholigo.anmka.com/public_html/backend/uploads|g" "$CONF"
+sed -i "s|scholigo.anmka.com/public;|scholigo.anmka.com/public_html/public;|g" "$CONF"
+nginx -t && systemctl reload nginx && echo "Nginx updated and reloaded OK"
+'}
+expect "password:"
+send "$password\r"
+expect eof

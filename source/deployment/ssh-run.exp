@@ -1,0 +1,11 @@
+#!/usr/bin/expect -f
+set timeout 60
+set password [lindex $argv 0]
+set command [lindex $argv 1]
+spawn ssh -o StrictHostKeyChecking=no -p 22 root@77.237.232.181 $command
+expect {
+    "password:" { send "$password\r"; exp_continue }
+    "Password:" { send "$password\r"; exp_continue }
+    eof { exit 0 }
+    timeout { exit 1 }
+}

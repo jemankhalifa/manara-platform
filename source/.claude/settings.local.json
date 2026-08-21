@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -r \"logo\" /home/adminanmkavps/web/e.anmka.com/public_html --include=\"*.ts\" --include=\"*.tsx\" --include=\"*.js\" --include=\"*.jsx\" ! -path \"*/node_modules/*\" ! -path \"*/.next/*\" -i)",
+      "Bash(pm2 logs *)"
+    ]
+  }
+}

@@ -1,0 +1,721 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Cairo is the default UI font for all locales (see layout body class). */
+@layer base {
+  body {
+    font-family: var(--font-cairo), "Cairo", ui-sans-serif, system-ui, sans-serif;
+  }
+  html[lang="ar"] body,
+  html[lang="ar"],
+  html[dir="rtl"] body,
+  html[dir="rtl"] {
+    font-family: var(--font-cairo), "Cairo", ui-sans-serif, system-ui, sans-serif !important;
+  }
+  html[lang="ar"] .font-display,
+  html[dir="rtl"] .font-display {
+    font-family: var(--font-cairo), "Cairo", ui-sans-serif, system-ui, sans-serif !important;
+  }
+  html[lang="ar"] .font-medex,
+  html[dir="rtl"] .font-medex {
+    font-family: var(--font-cairo), "Cairo", ui-sans-serif, system-ui, sans-serif !important;
+  }
+}
+
+@layer base {
+  :root {
+    --color-primary: #EB2D3C;
+    --color-primary-hover: #d42535;
+    --color-primary-light: #ff4757;
+    --color-primary-deep: #b91c28;
+    --color-secondary: #1a1a2e;
+    --color-secondary-hover: #2d2d44;
+    --color-secondary-muted: #333333;
+    --color-primary-rgb: 235, 45, 60;
+    --color-secondary-rgb: 26, 26, 46;
+    --color-accent: #EB2D3C;
+    --color-accent-rgb: 235, 45, 60;
+    --color-body-bg: #ffffff;
+    --color-body-text: #0f172a;
+    --color-footer-bg: #1a1a2e;
+    --color-footer-text: #ffffff;
+    --color-button-bg: #EB2D3C;
+    --color-button-bg-hover: #d42535;
+    --color-button-text: #ffffff;
+    --surface-auth: #0a0a12;
+    --surface-page-muted: #f8fafc;
+    --surface-page: #fafbfc;
+    --surface-page-gradient-end: #f0f4fa;
+    --surface-gradient-light: #fff5f5;
+    --neutral-scrollbar-track: #f8f9fa;
+    --neutral-scrollbar-thumb: #d1d5db;
+    --neutral-scrollbar-thumb-hover: #9ca3af;
+
+    --primary: 355 82% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 28% 14%;
+    --secondary-foreground: 0 0% 100%;
+    --background: 0 0% 100%;
+    --foreground: 240 28% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 28% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 28% 14%;
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 210 20% 96%;
+    --accent-foreground: 240 28% 14%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 355 82% 55%;
+    --radius: 0.75rem;
+    --success: 142 76% 36%;
+    --warning: 38 92% 50%;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 240 28% 14%;
+    --sidebar-primary: 355 82% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 20% 96%;
+    --sidebar-accent-foreground: 240 28% 14%;
+    --sidebar-border: 214 32% 91%;
+    --sidebar-ring: 355 82% 55%;
+
+    --chart-1: 355 82% 55%;
+    --chart-2: 355 60% 40%;
+    --chart-3: 142 76% 36%;
+    --chart-4: 38 92% 50%;
+    --chart-5: 0 84% 60%;
+  }
+
+  * {
+    @apply border-border;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button, a, [role="button"] {
+    touch-action: manipulation;
+  }
+
+  body {
+    @apply text-foreground;
+    background-color: var(--color-body-bg, hsl(var(--background)));
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  html[dir="ltr"] body {
+    font-family: var(--font-inter), system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .font-display {
+    font-family: var(--font-space-grotesk), var(--font-inter), system-ui, sans-serif;
+  }
+  /** Headings / copy on the page canvas — follows branding «نص الموقع» */
+  .text-body-theme {
+    color: var(--color-body-text);
+  }
+  .text-body-theme-muted {
+    color: var(--color-body-text);
+    opacity: 0.72;
+  }
+}
+
+
+@layer components {
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-xl border border-gray-200/60 shadow-lg;
+  }
+
+  .glass-card-light {
+    @apply bg-white/90 backdrop-blur-xl border border-gray-100 shadow-lg;
+  }
+
+  .gradient-primary {
+    background: linear-gradient(
+      135deg,
+      var(--color-primary),
+      var(--color-primary-hover),
+      var(--color-primary-deep)
+    );
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-muted));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .gradient-text-accent {
+    background: linear-gradient(
+      135deg,
+      var(--color-primary),
+      var(--color-primary-light),
+      var(--color-primary-light)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .gradient-primary-soft {
+    background: linear-gradient(to bottom right, var(--surface-gradient-light), #ffffff);
+  }
+
+  .gradient-primary-to-secondary {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  }
+
+  .bg-theme-primary {
+    background-color: var(--color-primary);
+  }
+
+  .bg-theme-primary-hover:hover {
+    background-color: var(--color-primary-hover);
+  }
+
+  .text-theme-primary {
+    color: var(--color-primary);
+  }
+
+  .text-theme-secondary {
+    color: var(--color-secondary);
+  }
+
+  .border-theme-primary {
+    border-color: var(--color-primary);
+  }
+
+  .ring-theme-primary {
+    --tw-ring-color: var(--color-primary);
+  }
+
+  .hover-lift {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+
+  .animate-fade-up {
+    animation: fadeUp 0.6s ease-out forwards;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  .medex-glow {
+    box-shadow: 0 0 40px rgba(var(--color-primary-rgb), 0.15), 0 0 80px rgba(var(--color-primary-rgb), 0.05);
+  }
+
+  .medex-border {
+    border: 1px solid rgba(var(--color-primary-rgb), 0.15);
+  }
+}
+
+/* Money Map only: force dark UI surfaces for hardcoded light classes */
+html[data-tenant-appearance="money-map-dark"] body {
+  background-color: var(--color-body-bg) !important;
+  color: var(--color-body-text) !important;
+}
+
+/* Medex hero badge: body !important color can win over non-important utilities; keep badge + icon white */
+html[data-tenant-appearance="money-map-dark"] #mm-hero-badge {
+  color: #ffffff !important;
+  border-color: rgb(255 255 255 / 0.3) !important;
+  background-color: rgb(255 255 255 / 0.1) !important;
+}
+html[data-tenant-appearance="money-map-dark"] #mm-hero-badge svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .bg-white,
+html[data-tenant-appearance="money-map-dark"] .bg-gray-50,
+html[data-tenant-appearance="money-map-dark"] .bg-gray-100,
+html[data-tenant-appearance="money-map-dark"] .bg-card {
+  background-color: #111827 !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .text-medex-dark,
+html[data-tenant-appearance="money-map-dark"] .text-gray-900,
+html[data-tenant-appearance="money-map-dark"] .text-gray-800,
+html[data-tenant-appearance="money-map-dark"] .text-gray-700,
+html[data-tenant-appearance="money-map-dark"] .text-gray-600,
+html[data-tenant-appearance="money-map-dark"] .text-gray-500,
+html[data-tenant-appearance="money-map-dark"] .text-gray-400,
+html[data-tenant-appearance="money-map-dark"] .text-slate-900,
+html[data-tenant-appearance="money-map-dark"] .text-slate-800,
+html[data-tenant-appearance="money-map-dark"] .text-slate-700,
+html[data-tenant-appearance="money-map-dark"] .text-slate-600,
+html[data-tenant-appearance="money-map-dark"] .text-slate-500,
+html[data-tenant-appearance="money-map-dark"] .text-slate-400,
+html[data-tenant-appearance="money-map-dark"] .text-muted-foreground {
+  color: #ffffff !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .border-gray-100,
+html[data-tenant-appearance="money-map-dark"] .border-gray-200,
+html[data-tenant-appearance="money-map-dark"] .border-slate-200,
+html[data-tenant-appearance="money-map-dark"] .border-slate-300,
+html[data-tenant-appearance="money-map-dark"] .border-slate-200\/60 {
+  border-color: #334155 !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .bg-gradient-to-b.from-gray-50,
+html[data-tenant-appearance="money-map-dark"] .from-gray-50,
+html[data-tenant-appearance="money-map-dark"] .to-gray-50,
+html[data-tenant-appearance="money-map-dark"] .via-white {
+  --tw-gradient-from: #0f172a var(--tw-gradient-from-position) !important;
+  --tw-gradient-via: #111827 var(--tw-gradient-via-position) !important;
+  --tw-gradient-to: #0f172a var(--tw-gradient-to-position) !important;
+}
+
+/*
+ * Money Map: intentional light “mint” FAQ band — the rules above invert every .bg-white and
+ * .text-slate-* for dark pages; this wrapper restores readable contrast inside that section only.
+ */
+html[data-tenant-appearance="money-map-dark"] .money-map-light-surface {
+  background-color: #111827 !important;
+  color: #ffffff !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .money-map-light-surface .bg-white {
+  background-color: #0f172a !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .money-map-light-surface .text-slate-900 {
+  color: #ffffff !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .money-map-light-surface .text-slate-600 {
+  color: #ffffff !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .money-map-light-surface .text-slate-700 {
+  color: #ffffff !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .money-map-light-surface .text-emerald-600 {
+  color: #ffffff !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .money-map-light-surface .border-emerald-100 {
+  border-color: #d1fae5 !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .money-map-light-surface .mm-faq-item {
+  border-color: rgba(167, 243, 208, 0.95) !important;
+  background-color: #ffffff !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .money-map-light-surface .border-emerald-200\/90 {
+  border-color: rgba(167, 243, 208, 0.9) !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .money-map-light-surface .bg-emerald-50\/60 {
+  background-color: rgba(236, 253, 245, 0.6) !important;
+}
+
+html[data-tenant-appearance="money-map-dark"] .money-map-light-surface .hover\:bg-emerald-50\/80:hover {
+  background-color: rgba(236, 253, 245, 0.8) !important;
+}
+
+/* Per-tenant user dark mode (when super admin enables theme_toggle) */
+html[data-theme-mode="dark"] body {
+  background-color: var(--color-body-bg) !important;
+  color: var(--color-body-text) !important;
+}
+
+/* Light surface utilities */
+html[data-theme-mode="dark"] .bg-white,
+html[data-theme-mode="dark"] .bg-gray-50,
+html[data-theme-mode="dark"] .bg-gray-100,
+html[data-theme-mode="dark"] .bg-card,
+html[data-theme-mode="dark"] .bg-slate-50,
+html[data-theme-mode="dark"] .bg-slate-100,
+html[data-theme-mode="dark"] .bg-slate-200 {
+  background-color: #111827 !important;
+}
+
+/* Arbitrary hex backgrounds (about, instructors, store, courses, etc.) */
+html[data-theme-mode="dark"] [class*="bg-[#F8FAFC]"],
+html[data-theme-mode="dark"] [class*="bg-[#f8fafc]"],
+html[data-theme-mode="dark"] [class*="bg-[#F1F5F9]"],
+html[data-theme-mode="dark"] [class*="bg-[#f1f5f9]"] {
+  background-color: var(--color-body-bg) !important;
+}
+
+/* Pastel icon/card tints */
+html[data-theme-mode="dark"] .bg-red-50 {
+  background-color: rgb(127 29 29 / 0.35) !important;
+}
+html[data-theme-mode="dark"] .bg-blue-50 {
+  background-color: rgb(30 58 138 / 0.35) !important;
+}
+html[data-theme-mode="dark"] .bg-green-50 {
+  background-color: rgb(20 83 45 / 0.35) !important;
+}
+html[data-theme-mode="dark"] .bg-purple-50 {
+  background-color: rgb(88 28 135 / 0.35) !important;
+}
+html[data-theme-mode="dark"] .bg-amber-50,
+html[data-theme-mode="dark"] .bg-emerald-50 {
+  background-color: rgb(6 78 59 / 0.35) !important;
+}
+
+/* Text — standard Tailwind */
+html[data-theme-mode="dark"] .text-medex-dark,
+html[data-theme-mode="dark"] .text-gray-900,
+html[data-theme-mode="dark"] .text-gray-800,
+html[data-theme-mode="dark"] .text-gray-700,
+html[data-theme-mode="dark"] .text-gray-600,
+html[data-theme-mode="dark"] .text-gray-500,
+html[data-theme-mode="dark"] .text-gray-400,
+html[data-theme-mode="dark"] .text-slate-900,
+html[data-theme-mode="dark"] .text-slate-800,
+html[data-theme-mode="dark"] .text-slate-700,
+html[data-theme-mode="dark"] .text-slate-600,
+html[data-theme-mode="dark"] .text-slate-500,
+html[data-theme-mode="dark"] .text-slate-400,
+html[data-theme-mode="dark"] .text-muted-foreground {
+  color: #f1f5f9 !important;
+}
+
+/* Arbitrary hex text (marketing pages) */
+html[data-theme-mode="dark"] [class*="text-[#0F172A]"],
+html[data-theme-mode="dark"] [class*="text-[#1d2856]"],
+html[data-theme-mode="dark"] [class*="text-[#475569]"],
+html[data-theme-mode="dark"] [class*="text-[#64748B]"],
+html[data-theme-mode="dark"] [class*="text-[#94A3B8]"],
+html[data-theme-mode="dark"] [class*="text-[#334155]"] {
+  color: #e2e8f0 !important;
+}
+
+html[data-theme-mode="dark"] .text-blue-600 {
+  color: #93c5fd !important;
+}
+html[data-theme-mode="dark"] .text-green-600 {
+  color: #86efac !important;
+}
+html[data-theme-mode="dark"] .text-purple-600 {
+  color: #d8b4fe !important;
+}
+
+/* Borders */
+html[data-theme-mode="dark"] .border-gray-100,
+html[data-theme-mode="dark"] .border-gray-200,
+html[data-theme-mode="dark"] .border-slate-200,
+html[data-theme-mode="dark"] .border-slate-300,
+html[data-theme-mode="dark"] .border-slate-200\/60,
+html[data-theme-mode="dark"] [class*="border-[#E2E8F0]"],
+html[data-theme-mode="dark"] [class*="border-[#CBD5E1]"] {
+  border-color: #334155 !important;
+}
+
+/* Light gradients → dark surfaces */
+html[data-theme-mode="dark"] .bg-gradient-to-b.from-gray-50,
+html[data-theme-mode="dark"] .from-gray-50,
+html[data-theme-mode="dark"] .to-gray-50,
+html[data-theme-mode="dark"] .via-white,
+html[data-theme-mode="dark"] [class*="from-[#1d2856]"] {
+  --tw-gradient-from: #0f172a var(--tw-gradient-from-position) !important;
+  --tw-gradient-via: #111827 var(--tw-gradient-via-position) !important;
+  --tw-gradient-to: #0f172a var(--tw-gradient-to-position) !important;
+}
+
+html[data-theme-mode="dark"] [class*="from-slate-100"],
+html[data-theme-mode="dark"] [class*="to-slate-50"] {
+  --tw-gradient-from: #1e293b var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: #0f172a var(--tw-gradient-to-position) !important;
+}
+
+/* Form controls */
+html[data-theme-mode="dark"] input,
+html[data-theme-mode="dark"] textarea,
+html[data-theme-mode="dark"] [role="combobox"] {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #334155 !important;
+}
+
+html[data-theme-mode="dark"] input::placeholder,
+html[data-theme-mode="dark"] textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+html[data-theme-mode="dark"] [data-radix-popper-content-wrapper] [role="listbox"],
+html[data-theme-mode="dark"] [role="listbox"] {
+  background-color: #111827 !important;
+  border-color: #334155 !important;
+  color: #f1f5f9 !important;
+}
+
+/* Hover states that assume light UI */
+html[data-theme-mode="dark"] .hover\:bg-red-50:hover,
+html[data-theme-mode="dark"] .hover\:bg-gray-50:hover,
+html[data-theme-mode="dark"] .hover\:bg-gray-100:hover,
+html[data-theme-mode="dark"] [class*="hover:bg-[#F8FAFC]"]:hover {
+  background-color: #1e293b !important;
+}
+
+html[data-theme-mode="dark"] .hover\:text-medex-red:hover,
+html[data-theme-mode="dark"] .hover\:text-red-700:hover,
+html[data-theme-mode="dark"] .group-hover\:text-medex-red:hover,
+html[data-theme-mode="dark"] .group-hover\:text-primary:hover {
+  color: var(--color-primary-light, #ff6b7a) !important;
+}
+
+/* Sticky header / mobile drawer */
+html[data-theme-mode="dark"] header.sticky,
+html[data-theme-mode="dark"] header[class*="bg-white"] {
+  background-color: color-mix(in srgb, var(--color-header-bg) 95%, transparent) !important;
+  border-color: #334155 !important;
+}
+
+html[data-theme-mode="dark"] .shadow-sm,
+html[data-theme-mode="dark"] .shadow-md,
+html[data-theme-mode="dark"] .shadow-xl,
+html[data-theme-mode="dark"] .shadow-2xl {
+  --tw-shadow-color: rgb(0 0 0 / 0.45);
+}
+
+/* Ring on cards */
+html[data-theme-mode="dark"] .ring-black\/\[0\.03\] {
+  --tw-ring-color: rgb(255 255 255 / 0.06) !important;
+}
+
+/* Nav — keep black link labels on light nav surfaces in user dark mode */
+html[data-theme-mode="dark"] header nav .text-black,
+html[data-theme-mode="dark"] .mobile-bottom-nav-shell .text-black {
+  color: #000 !important;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes revealUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes revealScale {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes revealScaleRotate {
+  from { opacity: 0; transform: scale(0) rotate(-20deg); }
+  to { opacity: 1; transform: scale(1) rotate(0); }
+}
+
+@keyframes growWidth {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+
+@keyframes floatYCalm {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.reveal-hidden {
+  opacity: 0;
+  transform: translateY(24px);
+  will-change: opacity, transform;
+}
+
+.reveal-hidden-scale {
+  opacity: 0;
+  transform: scale(0.9);
+  will-change: opacity, transform;
+}
+
+.reveal-visible {
+  animation: revealUp 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.reveal-visible-scale {
+  animation: revealScale 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.reveal-card {
+  opacity: 0;
+  transform: translateY(40px) scale(0.97);
+  will-change: opacity, transform;
+}
+
+.reveal-card-visible {
+  animation: revealUp 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.reveal-icon {
+  opacity: 0;
+  transform: scale(0) rotate(-20deg);
+  will-change: opacity, transform;
+}
+
+.reveal-icon-visible {
+  animation: revealScaleRotate 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.reveal-bar {
+  width: 0%;
+}
+
+.reveal-bar-visible {
+  animation: growWidth 0.8s ease-out forwards;
+}
+
+.cta-float {
+  will-change: transform;
+  animation: floatY 6s ease-in-out infinite;
+}
+
+.cta-float-calm {
+  will-change: transform;
+  animation: floatYCalm 9s ease-in-out infinite;
+}
+
+/*
+ * EmbryoBloom public pages only:
+ * - cleaner consistent section spacing
+ * - subtle fade-up animation for section blocks
+ */
+html[data-tenant-ux-mode="embryobloom-clean"] main > section {
+  padding-top: clamp(3.5rem, 6vw, 6rem) !important;
+  padding-bottom: clamp(3.5rem, 6vw, 6rem) !important;
+}
+
+html[data-tenant-ux-mode="embryobloom-clean"] main > section > * {
+  animation: fadeUp 0.55s ease-out both;
+}
+
+html[data-tenant-ux-mode="embryobloom-clean"] main section {
+  animation: fadeUp 0.55s ease-out both;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(2deg); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.05); }
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--neutral-scrollbar-track);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--neutral-scrollbar-thumb);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--neutral-scrollbar-thumb-hover);
+}
+
+/* Math keyboard (elbedaya-style) */
+.arabic-math-text {
+  font-family: var(--font-cairo), ui-monospace, Tahoma, "Segoe UI", sans-serif;
+  unicode-bidi: plaintext;
+  font-variant-numeric: normal;
+}
+
+.katex-ltr .katex {
+  font-size: 1.05em;
+}
+
+/* MathApex Academy — prevent horizontal page scroll */
+.mathapex-site {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+.mathapex-site img,
+.mathapex-site video,
+.mathapex-site iframe {
+  max-width: 100%;
+}
+
+/* DNE SAT Academy — hero watermark title (matches dnesat.com gradient-text) */
+.dnesat-hero-title {
+  font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  background: linear-gradient(
+    120deg,
+    #0e2a5d,
+    #1f4f8d,
+    #3a7caf,
+    #7bc0de,
+    #0e2a5d
+  );
+  background-size: 500% 500%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: dnesat-gradient-move 12s ease-in-out infinite;
+}
+
+@keyframes dnesat-gradient-move {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}

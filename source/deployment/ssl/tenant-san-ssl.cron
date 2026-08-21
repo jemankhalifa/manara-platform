@@ -1,0 +1,3 @@
+# Daily backup: ensure any missed tenant subdomains are added to the SAN certificate.
+# Installed by deployment/ssl/install-tenant-san-cron.sh
+15 3 * * * root /usr/local/bin/renew-tenant-san-ssl.sh >> /var/log/tenant-wildcard-ssl.log 2>&1

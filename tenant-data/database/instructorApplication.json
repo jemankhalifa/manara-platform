@@ -1,0 +1,34 @@
+[
+  {
+    "id": "4160060a-5e89-47e8-aa01-eb5969758f3f",
+    "name": "Test Instructor",
+    "email": "test@example.com",
+    "phone": "01000000000",
+    "specialization": "Web Development",
+    "experienceYears": null,
+    "portfolioUrl": null,
+    "message": "I want to join Manara team as an instructor with 5 years experience.",
+    "source": "test",
+    "status": "NEW",
+    "notes": null,
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-19T11:17:57.361Z",
+    "updatedAt": "2026-05-19T11:17:57.361Z"
+  },
+  {
+    "id": "c0ae887b-6f50-4d4d-9ddd-dc44d881d50c",
+    "name": "mostafa",
+    "email": "mostafa@anmka.com",
+    "phone": "0100000001",
+    "specialization": "web development",
+    "experienceYears": "+5",
+    "portfolioUrl": "https://web.whatsapp.com/",
+    "message": "tell me about yourself",
+    "source": "manara_instructors_page",
+    "status": "REVIEWING",
+    "notes": null,
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-19T11:35:07.091Z",
+    "updatedAt": "2026-05-19T11:35:59.828Z"
+  }
+]

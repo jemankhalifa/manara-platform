@@ -1,0 +1,19 @@
+#!/usr/bin/expect -f
+set timeout 300
+set password "2%1W3R/Vf5i%"
+set remote "root@77.237.232.181"
+set path "/home/adminanmkavps/scholigo.anmka.com/public_html"
+
+puts "Running remote setup..."
+spawn ssh -o StrictHostKeyChecking=no $remote "cd $path && bash deployment/remote-setup.sh"
+expect "password:"
+send "$password\r"
+expect eof
+
+puts "Configuring Nginx..."
+spawn ssh -o StrictHostKeyChecking=no $remote "cp $path/deployment/scholigo.anmka.com.nginx.conf /etc/nginx/sites-available/scholigo 2>/dev/null || cp $path/deployment/scholigo.anmka.com.nginx.conf /etc/nginx/conf.d/scholigo.conf 2>/dev/null; ln -sf /etc/nginx/sites-available/scholigo /etc/nginx/sites-enabled/scholigo 2>/dev/null || true; nginx -t 2>/dev/null && systemctl reload nginx 2>/dev/null || service nginx reload 2>/dev/null || echo 'Nginx reload - run manually if needed'"
+expect "password:"
+send "$password\r"
+expect eof
+
+puts "Done."

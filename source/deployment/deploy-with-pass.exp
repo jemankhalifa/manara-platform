@@ -1,0 +1,26 @@
+#!/usr/bin/expect -f
+set timeout 300
+set password "2%1W3R/Vf5i%"
+set remote "root@77.237.232.181"
+set path "/home/adminanmkavps/web/aydent.anmka.com/public_html"
+
+puts "Creating remote directory..."
+spawn ssh -o StrictHostKeyChecking=no $remote "mkdir -p $path && echo OK"
+expect "password:"
+send "$password\r"
+expect "OK"
+expect eof
+
+puts "Uploading files..."
+spawn rsync -avz --exclude node_modules --exclude backend/node_modules --exclude .env --exclude backend/.env --exclude .env.local --exclude '*.db' --exclude backend/data --exclude .git --exclude .next/cache -e "ssh -o StrictHostKeyChecking=no" . $remote:$path/
+expect "password:"
+send "$password\r"
+expect eof
+
+puts "Running remote setup..."
+spawn ssh -o StrictHostKeyChecking=no $remote "cd $path && bash deployment/remote-setup.sh"
+expect "password:"
+send "$password\r"
+expect eof
+
+puts "Deploy complete."

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "3a2d87f3-ee3e-4bff-8a52-74b951643c6e",
+    "name": "dfdfd",
+    "nameEn": "sdsds",
+    "slug": "sdsds",
+    "service": "store",
+    "icon": "/uploads/a46031ca-a905-4816-bb6b-e772fcc2a565.png",
+    "position": 0,
+    "status": "active",
+    "parentId": null,
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "price": 0,
+    "discountPrice": null,
+    "currency": "USD",
+    "createdAt": "2026-05-16T22:21:38.434Z",
+    "updatedAt": "2026-05-16T22:21:38.434Z"
+  }
+]

@@ -1,0 +1,7 @@
+#!/usr/bin/expect -f
+set timeout 15
+set password "2%1W3R/Vf5i%"
+spawn ssh -o StrictHostKeyChecking=no root@77.237.232.181 "grep -r scholigo /etc/nginx/ 2>/dev/null; echo '---'; curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:3002/; echo ''; curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:5002/api/health; echo ''"
+expect "password:"
+send "$password\r"
+expect eof

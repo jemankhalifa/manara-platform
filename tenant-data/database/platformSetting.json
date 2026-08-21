@@ -1,0 +1,191 @@
+[
+  {
+    "id": "080225ca-8e50-437d-9baf-312e44a6e351",
+    "key": "stripeSecretKey",
+    "value": "sk_live_...",
+    "group": "payment",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-19T13:32:54.279Z",
+    "updatedAt": "2026-05-19T13:32:54.279Z"
+  },
+  {
+    "id": "1440aa85-aa38-4d7f-89ff-b9c6408f375d",
+    "key": "tap_enabled",
+    "value": "true",
+    "group": "payment",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-19T13:32:54.259Z",
+    "updatedAt": "2026-05-19T13:32:54.259Z"
+  },
+  {
+    "id": "2aa8f650-ecbf-440e-8de9-0ddb4ee1f479",
+    "key": "coupon_enabled",
+    "value": "true",
+    "group": "payment",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-19T13:32:54.265Z",
+    "updatedAt": "2026-05-19T13:32:54.265Z"
+  },
+  {
+    "id": "427951e9-67a5-4403-bdf4-cf562ff4bc8e",
+    "key": "primary_color",
+    "value": "#2563EB",
+    "group": "appearance",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-11T06:40:29.625Z",
+    "updatedAt": "2026-05-11T06:40:29.625Z"
+  },
+  {
+    "id": "504fcb53-89e4-4972-9c22-a052c11c44b5",
+    "key": "admin_approval_enabled",
+    "value": "true",
+    "group": "payment",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-19T13:32:54.262Z",
+    "updatedAt": "2026-05-19T13:32:54.262Z"
+  },
+  {
+    "id": "558d45cb-1baf-4557-b069-06db2f2dba45",
+    "key": "font",
+    "value": "inter",
+    "group": "appearance",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-11T06:40:29.635Z",
+    "updatedAt": "2026-05-11T06:40:29.635Z"
+  },
+  {
+    "id": "5646a1b4-98ed-49a4-a418-99ec128da4bf",
+    "key": "logo",
+    "value": "/uploads/54a3fa1f-9905-40df-a87f-ccca3dfd2f77.jpeg",
+    "group": "branding",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-07-21T13:36:02.858Z",
+    "updatedAt": "2026-07-21T13:36:31.152Z"
+  },
+  {
+    "id": "5a4f4890-b2cd-41a4-b969-fa9978a2ba99",
+    "key": "socialLinkedin",
+    "value": "",
+    "group": "branding",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-07-21T13:36:02.904Z",
+    "updatedAt": "2026-07-21T13:36:02.904Z"
+  },
+  {
+    "id": "64f6a7f4-cd40-438e-a41a-dcf33ff2e39e",
+    "key": "socialFacebook",
+    "value": "https://www.facebook.com/share/18haCrvw8G/",
+    "group": "branding",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-07-21T13:36:02.885Z",
+    "updatedAt": "2026-07-21T13:36:31.182Z"
+  },
+  {
+    "id": "69ae5c88-7452-4c16-92da-041ec9e6a5bc",
+    "key": "store_enabled",
+    "value": "true",
+    "group": "store",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-16T22:24:30.880Z",
+    "updatedAt": "2026-07-21T13:36:31.211Z"
+  },
+  {
+    "id": "6a6c3e25-12ca-440a-a472-e101d0848591",
+    "key": "paypal_enabled",
+    "value": "true",
+    "group": "payment",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-19T13:32:54.256Z",
+    "updatedAt": "2026-05-19T13:32:54.256Z"
+  },
+  {
+    "id": "9292c4da-8ef9-46b1-b779-89c8814be8d0",
+    "key": "platformName",
+    "value": "Manara Institute",
+    "group": "branding",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-07-21T13:36:02.871Z",
+    "updatedAt": "2026-07-21T13:36:31.176Z"
+  },
+  {
+    "id": "9593ba74-bcfd-4d05-90b3-01d01c62bf50",
+    "key": "socialYoutube",
+    "value": "",
+    "group": "branding",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-07-21T13:36:02.911Z",
+    "updatedAt": "2026-07-21T13:36:02.911Z"
+  },
+  {
+    "id": "96be98c1-867d-4f13-9acc-2ef4dbd2e5eb",
+    "key": "stripe_enabled",
+    "value": "true",
+    "group": "payment",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-19T13:32:54.251Z",
+    "updatedAt": "2026-05-19T13:32:54.251Z"
+  },
+  {
+    "id": "a20b59aa-5773-411d-b376-0ea660add4fc",
+    "key": "socialInstagram",
+    "value": "https://www.instagram.com/manara.institute",
+    "group": "branding",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-07-21T13:36:02.894Z",
+    "updatedAt": "2026-07-21T13:36:31.192Z"
+  },
+  {
+    "id": "bee74c50-fb3d-4a48-993d-45788e5df130",
+    "key": "platform_commission_rate",
+    "value": "30",
+    "group": "payment",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-19T13:32:54.269Z",
+    "updatedAt": "2026-05-19T13:32:54.269Z"
+  },
+  {
+    "id": "cabf7e79-b30c-48d1-be06-69f5a9e990dd",
+    "key": "stripePublicKey",
+    "value": "pk_live_...",
+    "group": "payment",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-19T13:32:54.274Z",
+    "updatedAt": "2026-05-19T13:32:54.274Z"
+  },
+  {
+    "id": "cc9a511d-b0c0-40e3-baf1-aa9bd07ac190",
+    "key": "currency",
+    "value": "USD",
+    "group": "general",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-07-21T13:36:02.835Z",
+    "updatedAt": "2026-07-21T13:36:31.131Z"
+  },
+  {
+    "id": "e9daaf33-76c2-4168-9793-1a2960f64dfc",
+    "key": "contact_addresses_json",
+    "value": "[{\"label\":\"Egypt\",\"labelAr\":\"مصر\",\"address\":\"Cairo, Egypt\",\"addressAr\":\"القاهرة، مصر\"},{\"label\":\"Sudan\",\"labelAr\":\"السودان\",\"address\":\"Khartoum, Sudan\",\"addressAr\":\"الخرطوم، السودان\"}]",
+    "group": "branding",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-07-21T13:36:02.849Z",
+    "updatedAt": "2026-07-21T13:36:31.139Z"
+  },
+  {
+    "id": "f3bea3d9-96f9-407c-be74-8fd9d28ed724",
+    "key": "secondary_color",
+    "value": "#0EA5E9",
+    "group": "appearance",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-11T06:40:29.631Z",
+    "updatedAt": "2026-05-11T06:40:29.631Z"
+  },
+  {
+    "id": "fd4c8468-1dbc-4138-a392-04ae1756fb16",
+    "key": "button_style",
+    "value": "rounded-xl",
+    "group": "appearance",
+    "tenantId": "4e1e98c2-b038-439f-a2fd-12a8ba0f75dd",
+    "createdAt": "2026-05-11T06:40:29.639Z",
+    "updatedAt": "2026-05-11T06:40:29.639Z"
+  }
+]
